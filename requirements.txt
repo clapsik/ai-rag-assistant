@@ -1,0 +1,9 @@
+# Основные зависимости (все работают офлайн после установки)
+llama-cpp-python==0.3.12
+sentence-transformers==3.0.1
+faiss-cpu==1.11.0
+numpy==1.26.4
+
+# Резервный бэкенд (если llama-cpp-python не установится)
+# transformers==4.46.3
+# torch==2.5.1
